@@ -1,0 +1,21 @@
+[project]
+name = "app"
+version = "0.1.0"
+# сверить с `python3 --version` в окружении
+requires-python = ">=3.11"
+dependencies = []
+
+[dependency-groups]
+dev = []
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+# E/F — ошибки, I — порядок импортов, B — подозрительный код, UP — современный синтаксис
+select = ["E", "F", "I", "B", "UP"]
